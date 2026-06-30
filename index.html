@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oakridge Community School is a leading educational institution offering premium learning programs from Preschool to High School. Discover our academics, upcoming events, and vibrant community.">
+  <title>Oakridge Community School - Inspire, Learn, Achieve</title>
+  
+  <!-- Preconnect to Google Fonts for performance optimization -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Keyboard Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#" class="brand-group" aria-label="Oakridge Community School Homepage">
+        <!-- School Crest/Logo SVG -->
+        <svg class="brand-logo-svg" viewBox="0 0 100 100" width="48" height="48" aria-hidden="true">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/>
+          <!-- Shield Background -->
+          <path d="M50,18 C65,18 72,25 72,45 C72,65 50,82 50,82 C50,82 28,65 28,45 C28,25 35,18 50,18 Z" fill="currentColor" opacity="0.1"/>
+          <!-- Opened Book -->
+          <path d="M50,60 C46,55 38,55 32,57 L32,37 C38,35 46,35 50,40 C54,35 62,35 68,37 L68,57 C62,55 54,55 50,60 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="50" y1="40" x2="50" y2="60" stroke="currentColor" stroke-width="3"/>
+          <!-- Oak Leaf / Tree representing Growth and Knowledge -->
+          <path d="M50,22 C45,26 43,30 46,33 C49,36 50,34 50,34 C50,34 51,36 54,33 C57,30 55,26 50,22 Z" fill="var(--accent)"/>
+        </svg>
+        <div class="brand-info">
+          <span class="brand-name">Oakridge</span>
+          <span class="brand-tagline">Community School</span>
+        </div>
+      </a>
+
+      <!-- Pure CSS Responsive Hamburger Menu Toggle -->
+      <input type="checkbox" id="menu-toggle" class="nav-checkbox" aria-label="Toggle Navigation Menu">
+      <label for="menu-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-container" aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#programs" class="nav-link">Programs</a></li>
+          <li><a href="#admissions" class="nav-link">Admissions</a></li>
+          <li><a href="#events" class="nav-link">Events</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" aria-label="Introduction Banner">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-tag">Enrolling for Fall 2026</span>
+        <h1 class="hero-title">Nurturing Minds. Building Community.</h1>
+        <p class="hero-desc">Oakridge Community School provides a rigorous, child-centered educational experience. We foster curiosity, creativity, and integrity in every student, preparing them for a dynamic future.</p>
+        <div class="hero-ctas">
+          <a href="#admissions" class="btn btn-primary">Enroll Today</a>
+          <a href="#contact" class="btn btn-outline-white">Schedule a Tour</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <!-- Visual Fallback/Alternative: Detailed SVG Scene of Campus instead of generic image -->
+        <svg class="hero-img" viewBox="0 0 500 400" width="500" height="400" aria-label="Illustration of Oakridge Campus" role="img" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.2"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="roofGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#1e3a8a"/>
+              <stop offset="100%" stop-color="#1e40af"/>
+            </linearGradient>
+            <linearGradient id="facadeGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f8fafc"/>
+              <stop offset="100%" stop-color="#e2e8f0"/>
+            </linearGradient>
+          </defs>
+          <!-- Background sky -->
+          <rect width="500" height="400" fill="url(#skyGrad)" rx="18"/>
+          <!-- Sun -->
+          <circle cx="420" cy="80" r="30" fill="#f59e0b" opacity="0.85"/>
+          <circle cx="420" cy="80" r="40" fill="#f59e0b" opacity="0.2"/>
+          <!-- Clouds -->
+          <path d="M50,100 C70,100 80,90 90,100 C100,90 115,90 125,100 C135,100 140,110 130,120 C120,125 60,125 50,120 C40,110 40,100 50,100 Z" fill="white" opacity="0.9"/>
+          <path d="M300,60 C315,60 322,52 330,60 C337,52 348,52 355,60 C362,60 366,68 358,75 C350,80 307,80 300,75 C292,68 292,60 300,60 Z" fill="white" opacity="0.7"/>
+          
+          <!-- Hills/Grass in background -->
+          <path d="M-50,320 Q120,260 280,310 T550,300 L550,450 L-50,450 Z" fill="#10b981" opacity="0.3"/>
+          <path d="M-50,340 Q150,300 350,340 T550,330 L550,450 L-50,450 Z" fill="#059669" opacity="0.4"/>
+          <path d="M-50,360 Q200,320 400,360 T550,350 L550,450 L-50,450 Z" fill="#047857"/>
+
+          <!-- School Building -->
+          <!-- Left Wing -->
+          <rect x="80" y="190" width="100" height="170" fill="url(#facadeGrad)"/>
+          <polygon points="70,190 130,150 190,190" fill="url(#roofGrad)"/>
+          <!-- Main/Central block -->
+          <rect x="180" y="150" width="140" height="210" fill="url(#facadeGrad)" stroke="#cbd5e1" stroke-width="1"/>
+          <rect x="220" y="110" width="60" height="40" fill="url(#facadeGrad)"/>
+          <polygon points="210,110 250,80 290,110" fill="#f59e0b"/> <!-- Clock tower top -->
+          <circle cx="250" cy="130" r="8" fill="#1e3a8a"/> <!-- Clock -->
+          <!-- Right Wing -->
+          <rect x="320" y="190" width="100" height="170" fill="url(#facadeGrad)"/>
+          <polygon points="310,190 370,150 430,190" fill="url(#roofGrad)"/>
+          
+          <!-- Windows -->
+          <!-- Left Wing Windows -->
+          <rect x="95" y="210" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="145" y="210" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="95" y="260" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="145" y="260" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="95" y="310" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="145" y="310" width="20" height="30" rx="3" fill="#93c5fd"/>
+          
+          <!-- Right Wing Windows -->
+          <rect x="335" y="210" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="385" y="210" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="335" y="260" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="385" y="260" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="335" y="310" width="20" height="30" rx="3" fill="#93c5fd"/>
+          <rect x="385" y="310" width="20" height="30" rx="3" fill="#93c5fd"/>
+
+          <!-- Central Block Windows -->
+          <rect x="200" y="170" width="25" height="35" fill="#1e3a8a"/>
+          <rect x="275" y="170" width="25" height="35" fill="#1e3a8a"/>
+          <rect x="200" y="220" width="25" height="35" fill="#1e3a8a"/>
+          <rect x="275" y="220" width="25" height="35" fill="#1e3a8a"/>
+          <rect x="200" y="270" width="25" height="35" fill="#1e3a8a"/>
+          <rect x="275" y="270" width="25" height="35" fill="#1e3a8a"/>
+          
+          <!-- Entrance Door -->
+          <path d="M235,360 L235,310 C235,300 265,300 265,310 L265,360 Z" fill="#1e3a8a"/>
+          <circle cx="242" cy="335" r="2" fill="#f59e0b"/>
+          <circle cx="258" cy="335" r="2" fill="#f59e0b"/>
+
+          <!-- School Pathway & Trees -->
+          <path d="M225,360 L275,360 L320,400 L180,400 Z" fill="#cbd5e1"/>
+          <!-- Tree Left -->
+          <rect x="35" y="300" width="10" height="80" fill="#78350f"/>
+          <circle cx="40" cy="280" r="30" fill="#047857"/>
+          <circle cx="55" cy="270" r="20" fill="#10b981"/>
+          <!-- Tree Right -->
+          <rect x="445" y="290" width="8" height="90" fill="#78350f"/>
+          <circle cx="449" cy="270" r="25" fill="#047857"/>
+          <circle cx="435" cy="260" r="20" fill="#10b981"/>
+        </svg>
+
+        <!-- Floating Badges -->
+        <div class="hero-badge-floater one">
+          <div class="floater-icon">★</div>
+          <div class="floater-text">
+            <h5>A+ Grade</h5>
+            <span>State Board Rated</span>
+          </div>
+        </div>
+        <div class="hero-badge-floater two">
+          <div class="floater-icon">🎓</div>
+          <div class="floater-text">
+            <h5>100%</h5>
+            <span>Graduation Rate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Wrapper (Container for 2-column Grid) -->
+  <div class="container section-padding">
+    <div class="main-wrapper">
+      
+      <!-- Main Content Column -->
+      <main class="main-column" id="main-content">
+        
+        <!-- About Section -->
+        <section id="about" class="card-container" aria-labelledby="about-heading">
+          <h2 id="about-heading" class="section-title">About Our School</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>Founded in 1994, Oakridge Community School has been at the forefront of quality education for over three decades. Located in the heart of Oakridge, we represent a collaborative environment where students are inspired to grow, develop lifelong skills, and pursue academic excellence.</p>
+              <p>Our curriculum combines rigorous core coursework with extensive extracurricular options, fostering a balanced approach that promotes physical, intellectual, and creative development.</p>
+              <ul class="about-features">
+                <li>Innovative STEM & Arts Integration</li>
+                <li>Experienced & Dedicated Educators</li>
+                <li>Comprehensive Student Guidance & Counselling</li>
+                <li>State-of-the-Art Science & Computing Labs</li>
+              </ul>
+            </div>
+            <div class="about-graphic">
+              <!-- Visual School Shield Illustration -->
+              <svg viewBox="0 0 200 200" width="100%" height="auto" aria-hidden="true" style="max-height: 220px;">
+                <!-- Decorative Shield -->
+                <defs>
+                  <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="var(--secondary)"/>
+                    <stop offset="100%" stop-color="var(--primary)"/>
+                  </linearGradient>
+                </defs>
+                <path d="M100,20 C140,20 160,35 160,70 C160,120 100,170 100,170 C100,170 40,120 40,70 C40,35 60,20 100,20 Z" fill="url(#shieldGrad)" filter="drop-shadow(0 8px 16px rgba(30,58,138,0.15))"/>
+                <!-- Inner Shield Border -->
+                <path d="M100,30 C132,30 148,42 148,70 C148,110 100,152 100,152 C100,152 52,110 52,70 C52,42 68,30 100,30 Z" fill="none" stroke="white" stroke-width="2" stroke-dasharray="4 2" opacity="0.6"/>
+                <!-- Tree of Knowledge Icon -->
+                <path d="M100,130 L100,95 M100,110 L85,95 M100,102 L112,90" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                <!-- Tree foliage -->
+                <circle cx="100" cy="75" r="18" fill="var(--accent)"/>
+                <circle cx="88" cy="85" r="12" fill="var(--accent-light)" opacity="0.9"/>
+                <circle cx="112" cy="85" r="12" fill="var(--accent-light)" opacity="0.9"/>
+                <!-- Book Base -->
+                <path d="M80,125 Q100,120 120,125" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why Choose Our School Section -->
+        <section class="card-container" aria-labelledby="why-heading">
+          <h2 id="why-heading" class="section-title">Why Choose Our School</h2>
+          <div class="why-grid">
+            
+            <article class="why-card">
+              <div class="why-icon-container">
+                <!-- Academic Icon SVG -->
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18M12 15.82L19 12V18C19 19.1 15.87 20 12 20C8.13 20 5 19.1 5 18V12L12 15.82Z"/>
+                </svg>
+              </div>
+              <h3>Academic Excellence</h3>
+              <p>Our students consistently score above state averages in mathematics, literacy, and sciences, with dedicated university pathways.</p>
+            </article>
+
+            <article class="why-card">
+              <div class="why-icon-container">
+                <!-- Holistic Icon SVG -->
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.48 2 12S6.48 22 12 22 22 17.52 22 12 17.52 2 12 2M12 20C7.59 20 4 16.41 4 12S7.59 4 12 4 20 7.59 20 12 16.41 20 12 20M15.05 16.29C15.44 16.68 15.44 17.31 15.05 17.7S14.05 17.7 13.66 17.7L12 16.03L10.34 17.7C9.95 18.09 8.95 18.09 8.56 17.7S8.56 17.07 8.95 16.68L10.61 15.03L8.95 13.37C8.56 12.98 8.56 12.35 8.56 11.96S9.95 11.96 10.34 11.96L12 13.62L13.66 11.96C14.05 11.57 15.05 11.57 15.44 11.96S15.44 12.98 15.05 13.37L13.39 15.03L15.05 16.29M12 6C13.1 6 14 6.9 14 8S13.1 10 12 10 10 9.1 10 8 10.9 6 12 6Z"/>
+                </svg>
+              </div>
+              <h3>Holistic Growth</h3>
+              <p>We emphasize emotional intelligence, fine arts, leadership activities, and environmental stewardship programs.</p>
+            </article>
+
+            <article class="why-card">
+              <div class="why-icon-container">
+                <!-- Community Icon SVG -->
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16 13C15.71 13 15.42 13.03 15.14 13.08C16.3 14.12 17 15.54 17 17V20H22V17C22 14.78 18.44 13.5 16 13M8 13C5.56 13 2 14.28 2 16.5V19.5H14V16.5C14 14.28 10.44 13 8 13M8 5C5.79 5 4 6.79 4 9C4 11.21 5.79 13 8 13C10.21 13 12 11.21 12 9C12 6.79 10.21 5 8 5M16 5C15.72 5 15.46 5.03 15.2 5.09C15.71 6.19 16 7.4 16 8.7C16 10 15.71 11.21 15.2 12.31C15.46 12.37 15.72 12.4 16 12.4C18.21 12.4 20 10.61 20 8.4C20 6.19 18.21 5 16 5Z"/>
+                </svg>
+              </div>
+              <h3>Active Community</h3>
+              <p>Parents, teachers, and local mentors collaborate closely, supporting an dynamic, diverse learning environment.</p>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Featured Programs Section -->
+        <section id="programs" class="card-container" aria-labelledby="programs-heading">
+          <h2 id="programs-heading" class="section-title">Featured Programs</h2>
+          <div class="programs-grid">
+            
+            <!-- Program 1: Preschool -->
+            <article class="program-card">
+              <div class="program-img-wrapper">
+                <svg width="100%" height="100%" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="240" height="180" fill="hsl(162, 73%, 90%)"/>
+                  <circle cx="120" cy="90" r="40" fill="hsl(162, 73%, 38%)" opacity="0.2"/>
+                  <!-- Toy blocks icon design -->
+                  <rect x="90" y="70" width="30" height="30" fill="hsl(162, 73%, 38%)" rx="4"/>
+                  <text x="105" y="92" font-family="Plus Jakarta Sans" font-weight="800" font-size="18" fill="white" text-anchor="middle">A</text>
+                  
+                  <rect x="125" y="70" width="30" height="30" fill="hsl(38, 92%, 50%)" rx="4"/>
+                  <text x="140" y="92" font-family="Plus Jakarta Sans" font-weight="800" font-size="18" fill="white" text-anchor="middle">B</text>
+
+                  <rect x="107" y="35" width="30" height="30" fill="hsl(217, 91%, 60%)" rx="4"/>
+                  <text x="122" y="57" font-family="Plus Jakarta Sans" font-weight="800" font-size="18" fill="white" text-anchor="middle">1</text>
+                </svg>
+              </div>
+              <div class="program-content">
+                <span class="program-badge">Ages 3 - 5</span>
+                <h3>Early Years (Preschool)</h3>
+                <p>Play-based cognitive development focusing on social growth, early literacy, and tactile learning.</p>
+                <a href="#contact" class="program-link" aria-label="Learn more about Preschool Program">
+                  Explore Early Years 
+                  <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Program 2: Elementary School -->
+            <article class="program-card">
+              <div class="program-img-wrapper">
+                <svg width="100%" height="100%" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="240" height="180" fill="hsl(217, 91%, 92%)"/>
+                  <circle cx="120" cy="90" r="40" fill="hsl(217, 91%, 60%)" opacity="0.2"/>
+                  <!-- Book and pencil icon -->
+                  <rect x="90" y="65" width="60" height="45" fill="white" rx="3" stroke="hsl(217, 91%, 60%)" stroke-width="3"/>
+                  <line x1="100" y1="78" x2="140" y2="78" stroke="hsl(217, 91%, 60%)" stroke-width="2"/>
+                  <line x1="100" y1="88" x2="130" y2="88" stroke="hsl(217, 91%, 60%)" stroke-width="2"/>
+                  <!-- Pencil -->
+                  <polygon points="135,105 155,85 160,95 140,110" fill="hsl(38, 92%, 50%)"/>
+                </svg>
+              </div>
+              <div class="program-content">
+                <span class="program-badge">Grades 1 - 5</span>
+                <h3>Elementary School</h3>
+                <p>Constructing core foundations in math, language arts, foundational science, and cooperative exploration.</p>
+                <a href="#contact" class="program-link" aria-label="Learn more about Elementary School Program">
+                  Explore Elementary 
+                  <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Program 3: Middle School -->
+            <article class="program-card">
+              <div class="program-img-wrapper">
+                <svg width="100%" height="100%" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="240" height="180" fill="hsl(38, 92%, 93%)"/>
+                  <circle cx="120" cy="90" r="40" fill="hsl(38, 92%, 50%)" opacity="0.2"/>
+                  <!-- Lab beaker icon -->
+                  <path d="M105,60 L105,75 L90,115 C87,123 93,130 100,130 L140,130 C147,130 153,123 150,115 L135,75 L135,60 Z" fill="white" stroke="hsl(38, 92%, 50%)" stroke-width="3"/>
+                  <!-- Liquid inside -->
+                  <path d="M96,110 Q108,105 120,110 T144,110 L140,126 L100,126 Z" fill="hsl(217, 91%, 60%)"/>
+                  <line x1="102" y1="60" x2="138" y2="60" stroke="hsl(38, 92%, 50%)" stroke-width="3"/>
+                </svg>
+              </div>
+              <div class="program-content">
+                <span class="program-badge">Grades 6 - 8</span>
+                <h3>Middle School</h3>
+                <p>Nurturing independent thought, creative engineering, scientific research, and active sports leagues.</p>
+                <a href="#contact" class="program-link" aria-label="Learn more about Middle School Program">
+                  Explore Middle School 
+                  <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Program 4: High School -->
+            <article class="program-card">
+              <div class="program-img-wrapper">
+                <svg width="100%" height="100%" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="240" height="180" fill="hsl(224, 76%, 90%)"/>
+                  <circle cx="120" cy="90" r="40" fill="var(--primary)" opacity="0.2"/>
+                  <!-- Graduation mortarboard -->
+                  <polygon points="120,55 175,75 120,95 65,75" fill="var(--primary)"/>
+                  <rect x="100" y="85" width="40" height="25" fill="var(--primary)"/>
+                  <circle cx="120" cy="110" r="10" fill="var(--accent)"/>
+                  <path d="M175,75 L175,105 C175,110 170,115 170,115" fill="none" stroke="var(--accent)" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="program-content">
+                <span class="program-badge">Grades 9 - 12</span>
+                <h3>High School</h3>
+                <p>AP-level curricula, dedicated college counselor support, visual/perfoming arts, and community internships.</p>
+                <a href="#contact" class="program-link" aria-label="Learn more about High School Program">
+                  Explore High School 
+                  <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Latest News Section -->
+        <section class="card-container" aria-labelledby="news-heading">
+          <h2 id="news-heading" class="section-title">Latest News</h2>
+          <div class="news-grid">
+            
+            <article class="news-card">
+              <div class="news-card-content">
+                <div class="news-meta">
+                  <time datetime="2026-06-25">June 25, 2026</time>
+                  <span>• Academic</span>
+                </div>
+                <h3><a href="#">Science Olympiad Team Secures State Finals Victory</a></h3>
+                <p>Our junior chemistry and engineering teams took home 1st place in structural design at the State Science Olympiad, setting a new record score.</p>
+                <a href="#" class="news-readmore" aria-label="Read full article: Science Olympiad Victory">Read Article</a>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <div class="news-card-content">
+                <div class="news-meta">
+                  <time datetime="2026-06-18">June 18, 2026</time>
+                  <span>• Campus Life</span>
+                </div>
+                <h3><a href="#">Inauguration of New Interactive Green Roof Gardens</a></h3>
+                <p>Funded by our PTA and local eco-grants, the roof garden now functions as a hands-on lab for agricultural sciences and sustainability lessons.</p>
+                <a href="#" class="news-readmore" aria-label="Read full article: New Green Roof Gardens">Read Article</a>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <div class="news-card-content">
+                <div class="news-meta">
+                  <time datetime="2026-06-10">June 10, 2026</time>
+                  <span>• Athletics</span>
+                </div>
+                <h3><a href="#">Oakridge Wildcats Claim High School Soccer Cup</a></h3>
+                <p>In a thrilling penalty shootout, the Wildcats soccer team clinched the regional cup championship. Congratulations to coach and team!</p>
+                <a href="#" class="news-readmore" aria-label="Read full article: Soccer Cup Champions">Read Article</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Upcoming Events Section -->
+        <section id="events" class="card-container" aria-labelledby="events-heading">
+          <h2 id="events-heading" class="section-title">Upcoming Events</h2>
+          <div class="events-list">
+            
+            <!-- Event 1 -->
+            <article class="event-row">
+              <div class="event-date-box">
+                <span class="event-day">18</span>
+                <span class="event-month">Jul</span>
+              </div>
+              <div class="event-details">
+                <h3><a href="#">Fall admissions Info Session & Open House</a></h3>
+                <p>Meet our faculty, tour the class studios, and review learning support structures. Ideal for new prospective parents.</p>
+                <div class="event-time-loc">
+                  <span>🕒 10:00 AM - 1:00 PM</span>
+                  <span>📍 Central Auditorium</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Event 2 -->
+            <article class="event-row">
+              <div class="event-date-box">
+                <span class="event-day">24</span>
+                <span class="event-month">Jul</span>
+              </div>
+              <div class="event-details">
+                <h3><a href="#">Summer Community Arts & Music Showcase</a></h3>
+                <p>A celebration of student sculpture, painting, photography, and instrumental orchestras. Free entry for all families.</p>
+                <div class="event-time-loc">
+                  <span>🕒 5:00 PM - 8:30 PM</span>
+                  <span>📍 South Campus Amphitheater</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Event 3 -->
+            <article class="event-row">
+              <div class="event-date-box">
+                <span class="event-day">05</span>
+                <span class="event-month">Aug</span>
+              </div>
+              <div class="event-details">
+                <h3><a href="#">Parent-Teacher Council Prep & Alignment</a></h3>
+                <p>Initial alignment forum for the PTA committee to discuss volunteer scheduling and fall fundraising drives.</p>
+                <div class="event-time-loc">
+                  <span>🕒 6:30 PM - 8:00 PM</span>
+                  <span>📍 Conference Hall B</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Sidebar Column -->
+      <aside class="sidebar-column" aria-label="Quick Info & Announcements">
+        
+        <!-- Sidebar Widget: Quick Links -->
+        <section class="sidebar-widget" aria-labelledby="quicklinks-heading">
+          <h2 id="quicklinks-heading" class="widget-title">Quick Links</h2>
+          <ul class="quick-links-list">
+            <li class="quick-link-item">
+              <a href="#admissions">
+                <span>Admissions Portal</span>
+                <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+              </a>
+            </li>
+            <li class="quick-link-item">
+              <a href="#">
+                <span>Parent Portal (PowerSchool)</span>
+                <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+              </a>
+            </li>
+            <li class="quick-link-item">
+              <a href="#">
+                <span>Student Virtual Learning Directory</span>
+                <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+              </a>
+            </li>
+            <li class="quick-link-item">
+              <a href="#">
+                <span>Official Academic Calendar (PDF)</span>
+                <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+              </a>
+            </li>
+            <li class="quick-link-item">
+              <a href="#">
+                <span>Employment & Teaching Positions</span>
+                <svg viewBox="0 0 24 24"><path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Sidebar Widget: Announcements -->
+        <section class="sidebar-widget" aria-labelledby="announcements-heading">
+          <h2 id="announcements-heading" class="widget-title">Announcements</h2>
+          <div class="announcements-list">
+            
+            <article class="announcement-item urgent">
+              <span class="announcement-badge urgent-badge">Important</span>
+              <h4>Online Registration Deadline Extension</h4>
+              <p>Fall session enrollment deadline has been extended to July 15th. Apply today through the admissions portal.</p>
+            </article>
+
+            <article class="announcement-item">
+              <span class="announcement-badge info-badge">Admissions</span>
+              <h4>Preschool Screening Schedule</h4>
+              <p>Early childhood development screenings are being conducted by appointment between July 18 and July 22.</p>
+            </article>
+
+            <article class="announcement-item">
+              <span class="announcement-badge info-badge">General</span>
+              <h4>Annual Supply Drive Begins</h4>
+              <p>Our voluntary classroom supply donation boxes have been set up in the main lobby. Thank you for your support!</p>
+            </article>
+
+          </div>
+        </section>
+
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer id="contact" class="site-footer" aria-label="School Contact and Footer Information">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Footer Column 1: Identity -->
+        <div class="footer-logo-col">
+          <a href="#" class="brand-group" style="margin-bottom: var(--space-xs);">
+            <!-- Footer School Crest/Logo SVG -->
+            <svg class="brand-logo-svg" viewBox="0 0 100 100" width="40" height="40" aria-hidden="true" style="fill: white;">
+              <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/>
+              <path d="M50,18 C65,18 72,25 72,45 C72,65 50,82 50,82 C50,82 28,65 28,45 C28,25 35,18 50,18 Z" fill="currentColor" opacity="0.2"/>
+              <path d="M50,60 C46,55 38,55 32,57 L32,37 C38,35 46,35 50,40 C54,35 62,35 68,37 L68,57 C62,55 54,55 50,60 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+              <line x1="50" y1="40" x2="50" y2="60" stroke="currentColor" stroke-width="3"/>
+            </svg>
+            <span class="brand-name" style="color: white; font-size: 1.15rem;">Oakridge</span>
+          </a>
+          <p>Inspiring young leaders, thinkers, and creators through rich academic standards and active local collaboration.</p>
+          <!-- Social Media placeholders -->
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Oakridge School Facebook Profile">
+              <svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Oakridge School Twitter Profile">
+              <svg viewBox="0 0 24 24"><path d="M22.46,6C21.69,6.35 20.86,6.58 20,6.69C20.88,6.16 21.56,5.32 21.88,4.31C21.05,4.81 20.13,5.16 19.16,5.36C18.37,4.5 17.26,4 16,4C13.59,4 11.64,5.95 11.64,8.35C11.64,8.7 11.68,9.03 11.76,9.36C8.13,9.18 4.93,7.45 2.79,4.83C2.4,5.5 2.19,6.29 2.19,7.13C2.19,8.65 2.97,10 4.14,10.77C3.42,10.75 2.74,10.55 2.14,10.22C2.14,10.24 2.14,10.26 2.14,10.28C2.14,12.4 3.65,14.16 5.66,14.56C5.3,14.66 4.92,14.71 4.53,14.71C4.25,14.71 3.99,14.68 3.73,14.63C4.28,16.37 5.9,17.64 7.81,17.68C6.31,18.86 4.43,19.56 2.38,19.56C2.03,19.56 1.68,19.54 1.34,19.5C3.29,20.75 5.6,21.48 8.09,21.48C16.19,21.48 20.61,14.77 20.61,8.96C20.61,8.77 20.61,8.58 20.6,8.38C21.46,7.77 22.2,7 22.46,6Z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Oakridge School Instagram Profile">
+              <svg viewBox="0 0 24 24"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4A3.6,3.6 0 0,0 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6A3.6,3.6 0 0,0 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Oakridge School LinkedIn Profile">
+              <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Footer Column 2: Navigation Links -->
+        <div class="footer-col">
+          <h3>Quick Navigation</h3>
+          <ul class="footer-col-links">
+            <li><a href="#">Home Page</a></li>
+            <li><a href="#about">About Our Mission</a></li>
+            <li><a href="#programs">School Programs</a></li>
+            <li><a href="#events">Upcoming Dates</a></li>
+            <li><a href="#admissions">Enrollment Procedures</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 3: Admissions Directory -->
+        <div class="footer-col">
+          <h3>Academics</h3>
+          <ul class="footer-col-links">
+            <li><a href="#programs">Early Childhood</a></li>
+            <li><a href="#programs">Elementary Studies</a></li>
+            <li><a href="#programs">Middle School Labs</a></li>
+            <li><a href="#programs">AP High School</a></li>
+            <li><a href="#">Curriculum Standards</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Column 4: Contact Details -->
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <!-- Location Icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,17.25 12,22 12,22C12,22 22,17.25 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12C20,15.22 14.8,19.46 12,21.57C9.2,19.46 4,15.22 4,12A8,8 0 0,1 12,4M12,7A5,5 0 0,0 7,12A5,5 0 0,0 12,17A5,5 0 0,0 17,12A5,5 0 0,0 12,7M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z"/></svg>
+              <span>450 Academic Boulevard,<br>Oakridge, OR 97463</span>
+            </li>
+            <li>
+              <!-- Phone Icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+              <span>(541) 555-0190</span>
+            </li>
+            <li>
+              <!-- Mail Icon -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6A2,2 0 0,0 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/></svg>
+              <span>admissions@oakridgecommunity.edu</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 Oakridge Community School. All rights reserved. Registered Academic Institution.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
